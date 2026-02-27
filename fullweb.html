@@ -15,7 +15,7 @@
             /* font-family: monospace; */
         }
  
- 
+
         .navbar{
             background-color: navy;
             display: flex;
@@ -68,6 +68,7 @@
             align-items: center;
         
         }
+       
         .bannercontent{
                position: absolute;
     top: 50%;
@@ -90,6 +91,7 @@
 color:yellow;
 transform: translate(-40%, -60%);
         }
+        
         .flex{
             background: url(samples/nagarcoilflex.png);
              }
@@ -615,6 +617,83 @@ position: relative;
 
 .social-icons a:hover{
     color:gold;
+}
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px){
+
+/* Navbar */
+.navbar{
+    flex-direction: column;
+    padding: 10px;
+}
+
+.navlinks{
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+/* Banner */
+.bannercontent h1{
+    font-size: 22px;
+}
+
+.bannercontent p{
+    font-size: 14px;
+}
+
+/* Grid Section */
+.grid{
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Why Choose Section */
+.container{
+    flex-direction: column;
+}
+
+.features{
+    width: 100%;
+    grid-template-columns: 1fr;
+}
+
+.house-image{
+    width: 100%;
+}
+
+/* Services Images */
+.gal,
+.gall,
+.galle{
+    flex-direction: column;
+    display: flex;
+}
+
+.gal1 img,
+.gal2 img,
+.gall1 img,
+.gall2 img,
+.gall3 img,
+.gall4 img{
+    width: 100%;
+    height: auto;
+}
+
+/* Testimonials */
+.testimonial-section{
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Footer */
+.footer-container{
+    flex-direction: column;
+    text-align: center;
+}
+
 }
     </style>
 </head>

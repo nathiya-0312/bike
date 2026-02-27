@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* FLEX → Navbar */
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background: pink;
+    padding: 15px;
+}
+
+.nav a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+.title{
+    text-align: center;
+}
+
+/* GRID → Product Layout */
+.products{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* POSITION → Badge inside card */
+.card{
+    position: relative;
+    border: 1px solid gray;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s; /* Animation */
+}
+
+/* Animation & Transition */
+.card:hover{
+    transform: scale(1.1);
+    background: #ffe6e6;
+}
+
+/* Position Absolute */
+.sale{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: red;
+    color: white;
+    padding: 5px;
+}
+
+/* Button */
+button{
+    background: hotpink;
+    border: none;
+    padding: 10px;
+    color: white;
+}
+
+/* MEDIA QUERY → Mobile */
+@media(max-width:768px){
+    .products{
+        grid-template-columns: 1fr;
+    }
+
+    .nav{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+    </style>
+</head>
+
+
+<!-- FLEX → Navbar -->
+<nav class="nav">
+    <h2>DressShop</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<h1 class="title">Latest Collection</h1>
+
+<!-- GRID → Product Layout -->
+<div class="products">
+
+    <!-- POSITION used inside -->
+    <div class="card">
+        <span class="sale">SALE</span>
+        <img src="samples/co">
+        <h3>Red Dress</h3>
+        <p>$49</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <span class="sale">NEW</span>
+        <img src="https://via.placeholder.com/200">
+        <h3>Blue Dress</h3>
+        <p>$59</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <span class="sale">HOT</span>
+        <img src="https://via.placeholder.com/200">
+        <h3>Black Dress</h3>
+        <p>$69</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</body>
+</html>
+</body>
+</html>
